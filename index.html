@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran Mahasiswa (Modern)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Daftar Sekarang!</h2>
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="full_name">Nama Lengkap</label>
+                <input type="text" id="full_name" name="full_name" placeholder="Masukkan nama lengkap Anda" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="contoh@domain.com" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Minimal 8 karakter" required>
+            </div>
+            <div class="form-group">
+                <label>Jenis Kelamin</label>
+                <div class="radio-group">
+                    <input type="radio" id="male" name="gender" value="pria" required>
+                    <label for="male">Pria</label>
+                    <input type="radio" id="female" name="gender" value="wanita">
+                    <label for="female">Wanita</label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="dob">Tanggal Lahir</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+            <div class="form-group">
+                <label for="address">Alamat Lengkap</label>
+                <textarea id="address" name="address" rows="4" placeholder="Jalan, Nomor, Kota, Provinsi..." required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="program_study">Pilihan Program Studi</label>
+                <select id="program_study" name="program_study" required>
+                    <option value="">-- Pilih Program Studi --</option>
+                    <option value="informatika">Informatika</option>
+                    <option value="sistem_informasi">Sistem Informasi</option>
+                    <option value="teknik_elektro">Teknik Elektro</option>
+                    <option value="akuntansi">Akuntansi</option>
+                    <option value="manajemen">Manajemen</option>
+                    <option value="hukum">Hukum</option>
+                    <option value="arsitektur">Arsitektur</option>
+                    <option value="desain_komunikasi_visual">Desain Komunikasi Visual</option>
+                </select>
+            </div>
+            <button type="submit">Daftar Sekarang!</button>
+        </form>
+        <div class="form-footer">
+            Dibuat oleh: Javier Bhagawanta <br> NIM: 202310370311314
+        </div>
+    </div>
+</body>
+</html>
